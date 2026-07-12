@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Landing Page</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+}
+
+header{
+    background:steelblue;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.container{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:40px;
+    gap:20px;
+}
+
+.content{
+    flex:1;
+}
+
+.content h2{
+    margin-bottom:15px;
+}
+
+.content p{
+    margin-bottom:20px;
+    line-height:25px;
+}
+
+button{
+    padding:10px 20px;
+}
+
+img{
+    width:300px;
+    max-width:100%;
+}
+
+footer{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+@media(max-width:768px){
+
+.container{
+    flex-direction:column;
+    text-align:center;
+}
+
+img{
+    width:200px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>My Website</h1>
+</header>
+
+<div class="container">
+
+<div class="content">
+<h2>Welcome</h2>
+
+<p>
+This is a responsive landing page.
+It works on both desktop and mobile devices.
+</p>
+
+<button>Learn More</button>
+
+</div>
+
+<div>
+<img src="image1.jpg" alt="Image">
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 My Website</p>
+</footer>
+
+</body>
+</html>
